@@ -261,9 +261,9 @@
 }
 .day-banner p { max-width: 570px; font-size: 15px; line-height: 1.6; }
 .day-banner > b { display: block; margin-top: 30px; }
-.day-banner-pink { background: #f2b4cb; }
-.day-banner-yellow { background: #f7d47c; }
-.day-banner-blue { background: #b8e1dc; }
+.day-banner-pink { background: #D94F83; }
+.day-banner-yellow { background: #F4B72F; }
+.day-banner-blue { background: #A9DCD6; }
 
 .schedule { max-width: 1050px; margin: 0 auto; }
 .schedule-item {
