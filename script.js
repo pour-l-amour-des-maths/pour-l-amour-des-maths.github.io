@@ -14,7 +14,7 @@
     }));
   }
 
-  const words = ['aimer', 'kiffer', 'adorer', 'apprivoiser', 'célébrer'];
+  const words = ['aimer', 'kiffer', 'adorer', 'apprivoiser', 'célébrer', 'chérir', 'idolâtrer', 'vénérer'];
   const changingWord = document.getElementById('changing-word');
   if (changingWord && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     let index = 0;
