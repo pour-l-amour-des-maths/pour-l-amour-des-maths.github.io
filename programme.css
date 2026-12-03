@@ -261,7 +261,7 @@
 }
 .day-banner p { max-width: 570px; font-size: 15px; line-height: 1.6; }
 .day-banner > b { display: block; margin-top: 30px; }
-.day-banner-pink { background: #D94F83; }
+.day-banner-pink { background: var(--p-pink-light); }
 .day-banner-yellow { background: #F4B72F; }
 .day-banner-blue { background: #A9DCD6; }
 
